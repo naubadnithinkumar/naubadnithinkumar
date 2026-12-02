@@ -19,6 +19,27 @@ That usually means designing for the things demos skip: useful context, clear bo
 | **Specialized products that connect** | A great workforce tool, finance tool, or developer tool should work together—not disappear into one giant platform. |
 | **Proof over theatre** | Measure the value, show the assumptions, and be honest about what the system can’t do. |
 
+### Featured open-source project
+
+<table>
+<tr>
+<td width="100%" valign="top">
+<h2><a href="https://github.com/agentlyra-labs/agent-lyra-sdk">◌ Agent Lyra SDK</a></h2>
+<p><strong>Build locally. Orchestrate intelligently. Learn from experience.</strong></p>
+<p>
+<a href="https://github.com/agentlyra-labs/agent-lyra-sdk"><img src="https://img.shields.io/badge/Source-MIT-167A8B?style=flat-square&amp;logo=github" alt="MIT open source"></a>
+<a href="https://www.npmjs.com/package/agent-lyra"><img src="https://img.shields.io/npm/v/agent-lyra?style=flat-square&amp;logo=npm&amp;label=npm" alt="npm version"></a>
+<a href="https://pypi.org/project/agent-lyra/"><img src="https://img.shields.io/pypi/v/agent-lyra?style=flat-square&amp;logo=python&amp;label=PyPI" alt="PyPI version"></a>
+<a href="https://github.com/agentlyra-labs/agent-lyra-sdk/stargazers"><img src="https://img.shields.io/github/stars/agentlyra-labs/agent-lyra-sdk?style=flat-square&amp;logo=github" alt="GitHub stars"></a>
+</p>
+<p>A local-first SDK for building agent workflows, reusable skills and evidence-based project memory — with optional Cloud connectivity through the packaged SDK.</p>
+<p><code>Agent orchestration</code> · <code>Project memory</code> · <code>Reusable skills</code> · <code>MCP</code></p>
+<pre>npm install agent-lyra</pre>
+<p><strong><a href="https://github.com/agentlyra-labs/agent-lyra-sdk">Explore the source →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/agentlyra-labs/agent-lyra-sdk#get-started">Quickstart</a> &nbsp;·&nbsp; <a href="https://agentlyra.in">Website</a></p>
+</td>
+</tr>
+</table>
+
 ### In the workshop now
 
 <table>
