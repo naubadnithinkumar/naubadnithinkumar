@@ -21,7 +21,7 @@ That means thinking beyond the demo: **useful context, clear boundaries, connect
 <br/>
 
 <div align="center">
-  <img src="./assets/neo-projects.svg" width="100%" alt="Featured open-source projects: Agent Lyra SDK and GraphSnip" />
+  <img src="./assets/neo-projects.svg" width="100%" alt="Featured open-source projects: Agent Lyra SDK and CtxLoop" />
 </div>
 
 <table>
@@ -39,11 +39,11 @@ Local-first tooling for building agent workflows, reusable skills and project me
 </td>
 <td width="50%" valign="top">
 
-**GRAPHSNIP**
+**CtxLoop**
 
 Repository intelligence for delivering more relevant context to coding agents, with an emphasis on measurable token efficiency.
 
-[**SOURCE ↗**](https://github.com/naubadnithinkumar/graphsnip) · [Explore the repository](https://github.com/naubadnithinkumar/graphsnip#readme)
+[**SOURCE ↗**](https://github.com/naubadnithinkumar/CtxLoop) · [Explore the repository](https://github.com/naubadnithinkumar/CtxLoop#readme)
 
 </td>
 </tr>
@@ -62,7 +62,7 @@ Repository intelligence for delivering more relevant context to coding agents, w
 | **AGENT LYRA** | Domain-specific agent experiences and connected workflows | [Explore ↗](https://agentlyra.in) |
 | **LYRA WORKFORCE** | How people, skills, projects, and tasks fit into an AI-assisted workspace | [Explore ↗](https://workforce.agentlyra.in) |
 | **MEMORY ENGINE** | Reusable learnings across agent execution and developer workflows | [Source ↗](https://github.com/agentlyra-labs/memory-engine) |
-| **GRAPHSNIP** | Graph-derived code context and context efficiency | [Source ↗](https://github.com/naubadnithinkumar/graphsnip) |
+| **CtxLoop** | Graph-derived code context and context efficiency | [Source ↗](https://github.com/naubadnithinkumar/CtxLoop) |
 
 ### 04 / HOW I WORK
 
