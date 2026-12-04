@@ -1,67 +1,88 @@
-<p align="center">
-  <img src="./assets/connected-systems-banner.png" alt="Connected systems visual" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=16&duration=2800&pause=1100&color=167A8B&center=true&vCenter=true&width=760&lines=Building+AI+products+that+connect+context+to+action.;Making+agentic+systems+useful%2C+inspectable%2C+and+human-led." alt="Professional focus statement" />
-</p>
+<img src="./assets/neo-hero.svg" width="100%" alt="Building AI that works — context, action, accountability" />
 
-### The kind of work I’m drawn to
+<br/>
+
+**SOFTWARE ENGINEER · AI SYSTEMS BUILDER · OPEN SOURCE**
+
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE-242424?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naubadnithinkumar?tab=repositories)
+[![Agent Lyra](https://img.shields.io/badge/AGENT_LYRA-VISIT-F8DF76?style=for-the-badge&labelColor=242424)](https://agentlyra.in)
+[![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-D8F291?style=for-the-badge&logo=linkedin&labelColor=242424)](https://www.linkedin.com/)
+
+</div>
+
+### THE WORK BEHIND THE WORK
 
 I build at the point where a promising AI capability becomes a dependable product.
 
-That usually means designing for the things demos skip: useful context, clear boundaries, connected systems, and a person who can understand what happened and decide what happens next.
+That means thinking beyond the demo: **useful context, clear boundaries, connected systems, measurable results, and people who remain in control.** My background spans mobile and frontend engineering, and my current focus is agent runtimes, repository intelligence, memory, and practical AI workflows.
 
-| I build for | What that looks like |
-|---|---|
-| **Context before cleverness** | Agents should understand the relevant system, not confidently guess around it. |
-| **Action with accountability** | Helpful workflows leave a trail people can inspect, adjust, and own. |
-| **Specialized products that connect** | A great workforce tool, finance tool, or developer tool should work together—not disappear into one giant platform. |
-| **Proof over theatre** | Measure the value, show the assumptions, and be honest about what the system can’t do. |
+<br/>
 
-### Featured open-source project
+<div align="center">
+  <img src="./assets/neo-projects.svg" width="100%" alt="Featured open-source projects: Agent Lyra SDK and GraphSnip" />
+</div>
 
 <table>
 <tr>
-<td width="100%" valign="top">
-<h2><a href="https://github.com/agentlyra-labs/agent-lyra-sdk">◌ Agent Lyra SDK</a></h2>
-<p><strong>Build locally. Orchestrate intelligently. Learn from experience.</strong></p>
-<p>
-<a href="https://github.com/agentlyra-labs/agent-lyra-sdk"><img src="https://img.shields.io/badge/Source-MIT-167A8B?style=flat-square&amp;logo=github" alt="MIT open source"></a>
-<a href="https://www.npmjs.com/package/agent-lyra"><img src="https://img.shields.io/npm/v/agent-lyra?style=flat-square&amp;logo=npm&amp;label=npm" alt="npm version"></a>
-<a href="https://pypi.org/project/agent-lyra/"><img src="https://img.shields.io/pypi/v/agent-lyra?style=flat-square&amp;logo=python&amp;label=PyPI" alt="PyPI version"></a>
-<a href="https://github.com/agentlyra-labs/agent-lyra-sdk/stargazers"><img src="https://img.shields.io/github/stars/agentlyra-labs/agent-lyra-sdk?style=flat-square&amp;logo=github" alt="GitHub stars"></a>
-</p>
-<p>A local-first SDK for building agent workflows, reusable skills and evidence-based project memory — with optional Cloud connectivity through the packaged SDK.</p>
-<p><code>Agent orchestration</code> · <code>Project memory</code> · <code>Reusable skills</code> · <code>MCP</code></p>
-<pre>npm install agent-lyra</pre>
-<p><strong><a href="https://github.com/agentlyra-labs/agent-lyra-sdk">Explore the source →</a></strong> &nbsp;·&nbsp; <a href="https://github.com/agentlyra-labs/agent-lyra-sdk#get-started">Quickstart</a> &nbsp;·&nbsp; <a href="https://agentlyra.in">Website</a></p>
+<td width="50%" valign="top">
+
+**AGENT LYRA SDK**
+
+Local-first tooling for building agent workflows, reusable skills and project memory, with optional cloud connectivity.
+
+`npm install agent-lyra`
+
+[**SOURCE ↗**](https://github.com/agentlyra-labs/agent-lyra-sdk) · [npm](https://www.npmjs.com/package/agent-lyra) · [PyPI](https://pypi.org/project/agent-lyra/)
+
+</td>
+<td width="50%" valign="top">
+
+**GRAPHSNIP**
+
+Repository intelligence for delivering more relevant context to coding agents, with an emphasis on measurable token efficiency.
+
+[**SOURCE ↗**](https://github.com/naubadnithinkumar/graphsnip) · [Explore the repository](https://github.com/naubadnithinkumar/graphsnip#readme)
+
 </td>
 </tr>
 </table>
 
-### In the workshop now
+<br/>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>◌ Agent Lyra</h3>
-      <p>A conversational layer for connecting domain expertise, agent skills, and real work.</p>
-      <p><a href="https://agentlyra.in">Visit AgentLyra →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>↗ Lyra Workforce</h3>
-      <p>Exploring how talent, project, and task context can flow naturally into an AI-assisted workspace.</p>
-      <p><a href="https://workforce.agentlyra.in">Visit Workforce →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>⌘ GraphSnip</h3>
-      <p>Giving coding agents precise, graph-derived context—and measuring the token savings honestly.</p>
-      <p><a href="https://github.com/naubadnithinkumar/graphsnip">Explore graphsnip →</a></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/neo-principles.svg" width="100%" alt="Engineering principles: context first, accountable actions, connected systems, evidence-based decisions" />
+</div>
 
-<p align="center">
-  <sub>Building in public · Learning through prototypes · Turning “interesting” into “useful”</sub>
-</p>
+### 03 / THE WORKSHOP
+
+| WORKSTREAM | WHAT I AM EXPLORING | LINK |
+| :--- | :--- | :--- |
+| **AGENT LYRA** | Domain-specific agent experiences and connected workflows | [Explore ↗](https://agentlyra.in) |
+| **LYRA WORKFORCE** | How people, skills, projects, and tasks fit into an AI-assisted workspace | [Explore ↗](https://workforce.agentlyra.in) |
+| **MEMORY ENGINE** | Reusable learnings across agent execution and developer workflows | [Source ↗](https://github.com/agentlyra-labs/memory-engine) |
+| **GRAPHSNIP** | Graph-derived code context and context efficiency | [Source ↗](https://github.com/naubadnithinkumar/graphsnip) |
+
+### 04 / HOW I WORK
+
+```text
+UNDERSTAND THE SYSTEM
+       ↓
+BUILD A SMALL, USEFUL THING
+       ↓
+MEASURE WHAT ACTUALLY IMPROVED
+       ↓
+MAKE IT MORE RELIABLE
+       ↺
+```
+
+<div align="center">
+
+---
+
+**BUILD IN PUBLIC. MEASURE THE VALUE. KEEP THE HUMAN IN CONTROL.**
+
+<sub>Engineering • Open source • AI systems</sub>
+
+</div>
