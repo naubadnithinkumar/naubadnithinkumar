@@ -21,12 +21,12 @@ That means thinking beyond the demo: **useful context, clear boundaries, connect
 <br/>
 
 <div align="center">
-  <img src="./assets/neo-projects.svg" width="100%" alt="Featured open-source projects: Agent Lyra SDK and Ctx Loop" />
+  <img src="./assets/neo-projects.svg" width="100%" alt="Featured open-source project: Agent Lyra SDK" />
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 **AGENT LYRA SDK**
 
@@ -35,15 +35,6 @@ Local-first tooling for building agent workflows, reusable skills and project me
 `npm install agent-lyra`
 
 [**SOURCE ↗**](https://github.com/agentlyra-labs/agent-lyra-sdk) · [npm](https://www.npmjs.com/package/agent-lyra) · [PyPI](https://pypi.org/project/agent-lyra/)
-
-</td>
-<td width="50%" valign="top">
-
-**CTX LOOP**
-
-Repository intelligence for delivering more relevant context to coding agents, with an emphasis on measurable token efficiency.
-
-[**SOURCE ↗**](https://github.com/naubadnithinkumar/CtxLoop) · [Explore the repository](https://github.com/naubadnithinkumar/CtxLoop#readme)
 
 </td>
 </tr>
@@ -61,8 +52,6 @@ Repository intelligence for delivering more relevant context to coding agents, w
 | :--- | :--- | :--- |
 | **AGENT LYRA** | Domain-specific agent experiences and connected workflows | [Explore ↗](https://agentlyra.in) |
 | **LYRA WORKFORCE** | How people, skills, projects, and tasks fit into an AI-assisted workspace | [Explore ↗](https://workforce.agentlyra.in) |
-| **MEMORY ENGINE** | Reusable learnings across agent execution and developer workflows | [Source ↗](https://github.com/agentlyra-labs/memory-engine) |
-| **CTX LOOP** | Graph-derived code context and context efficiency | [Source ↗](https://github.com/naubadnithinkumar/CtxLoop) |
 
 ### 04 / HOW I WORK
 
