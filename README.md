@@ -21,7 +21,7 @@ That means thinking beyond the demo: **useful context, clear boundaries, connect
 <br/>
 
 <div align="center">
-  <img src="./assets/neo-projects.svg" width="100%" alt="Featured open-source project: Agent Lyra SDK" />
+  <img src="./assets/neo-lyra-sdk.svg" width="100%" alt="Featured open-source project: Agent Lyra SDK" />
 </div>
 
 <table>
