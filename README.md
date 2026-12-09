@@ -1,47 +1,40 @@
 <div align="center">
 
-<img src="./assets/neo-hero.svg" width="100%" alt="Building AI that works — context, action, accountability" />
+<img src="./assets/personal-hero.svg" width="100%" alt="Hey, I'm Nithin. Curiosity. Code. Repeat." />
 
-<br/>
-
-**SOFTWARE ENGINEER · AI SYSTEMS BUILDER · OPEN SOURCE**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE-242424?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naubadnithinkumar?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-D8F291?style=for-the-badge&logo=linkedin&labelColor=242424)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naubadnithin/)
 
 </div>
 
-### THE WORK BEHIND THE WORK
+## A little about me.
 
-I build at the point where a promising AI capability becomes a dependable product.
+Software engineer. Curious by default. I enjoy building things, questioning how they work, and occasionally breaking them to understand them better.
 
-That means thinking beyond the demo: **useful context, clear boundaries, connected systems, measurable results, and people who remain in control.** My background spans mobile and frontend engineering, and my current focus is agent runtimes, repository intelligence, memory, and practical AI workflows.
+My journey spans mobile development, frontend engineering and experiments with AI. There's always something new to learn.
 
-<br/>
+## Things I tinker with
 
-<div align="center">
-  <img src="./assets/neo-principles.svg" width="100%" alt="Engineering principles: context first, accountable actions, connected systems, evidence-based decisions" />
-</div>
+`JavaScript` · `TypeScript` · `React` · `Kotlin` · `Python` · `AI` · `Open Source`
 
-### HOW I WORK
+## What's cooking?
 
-```text
-UNDERSTAND THE SYSTEM
-       ↓
-BUILD A SMALL, USEFUL THING
-       ↓
-MEASURE WHAT ACTUALLY IMPROVED
-       ↓
-MAKE IT MORE RELIABLE
-       ↺
-```
+A little corner for my public projects and experiments, refreshed automatically.
 
-<div align="center">
+<!-- PROJECTS:START -->
+
+- [agentest](https://github.com/naubadnithinkumar/agentest)
+- [ai-yearbook](https://github.com/naubadnithinkumar/ai-yearbook)
+- [save-sift](https://github.com/naubadnithinkumar/save-sift)
+- [harness2](https://github.com/naubadnithinkumar/harness2)
+
+<!-- PROJECTS:END -->
+
+[Explore all public repositories](https://github.com/naubadnithinkumar?tab=repositories)
 
 ---
 
-**BUILD IN PUBLIC. MEASURE THE VALUE. KEEP THE HUMAN IN CONTROL.**
+<div align="center">
 
-<sub>Engineering • Open source • AI systems</sub>
+**Always a work in progress. Just like everything I build.**
 
 </div>
