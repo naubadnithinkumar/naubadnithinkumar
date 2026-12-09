@@ -24,19 +24,20 @@ My journey spans mobile development, frontend engineering and experiments with A
 
 > **⚡ Want your own AI Footprint?** No cloud. Just local logs and a little Git magic.
 
-Clone [AI Yearbook](https://github.com/naubadnithinkumar/ai-yearbook) and your own GitHub profile repository. From the AI Yearbook checkout (Node 20+), replace `~/profile-repo` with your profile checkout path.
+Use [AI Yearbook](https://github.com/naubadnithinkumar/ai-yearbook) with Node 20+ and a local checkout of your GitHub profile repository. Replace `~/profile-repo` with your profile checkout path.
 
 **🎨 Make it on the fly**
 ```bash
-node node/bin/cli.js profile-sync ~/profile-repo
+npx ai-yearbook@latest profile-sync ~/profile-repo
 ```
 **🚀 Ship it to GitHub**
 ```bash
-node node/bin/cli.js profile-sync ~/profile-repo --push
+npx ai-yearbook@latest profile-sync ~/profile-repo --push
 ```
 **☕ Let your Mac do the work — every 6 hours**
 ```bash
-node node/bin/cli.js profile-sync ~/profile-repo --schedule
+npm install -g ai-yearbook@latest
+ai-yearbook profile-sync ~/profile-repo --schedule
 ```
 <sub>Scheduling requires macOS and working Git credentials. Embed <code>assets/ai-footprint.svg</code> in your profile README. Only aggregate usage is published.</sub>
 
