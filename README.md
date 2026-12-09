@@ -20,6 +20,26 @@ My journey spans mobile development, frontend engineering and experiments with A
 
 [![AI Coding Footprint](./assets/ai-footprint.svg)](https://github.com/naubadnithinkumar/ai-yearbook)
 
+
+
+> **⚡ Want your own AI Footprint?** No cloud. Just local logs and a little Git magic.
+
+Clone [AI Yearbook](https://github.com/naubadnithinkumar/ai-yearbook) and your own GitHub profile repository. From the AI Yearbook checkout (Node 20+), replace `~/profile-repo` with your profile checkout path.
+
+**🎨 Make it on the fly**
+```bash
+node node/bin/cli.js profile-sync ~/profile-repo
+```
+**🚀 Ship it to GitHub**
+```bash
+node node/bin/cli.js profile-sync ~/profile-repo --push
+```
+**☕ Let your Mac do the work — every 6 hours**
+```bash
+node node/bin/cli.js profile-sync ~/profile-repo --schedule
+```
+<sub>Scheduling requires macOS and working Git credentials. Embed <code>assets/ai-footprint.svg</code> in your profile README. Only aggregate usage is published.</sub>
+
 ## What's cooking?
 
 A little corner for my public projects and experiments, refreshed automatically.
