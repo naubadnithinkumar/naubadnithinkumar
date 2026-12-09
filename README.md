@@ -22,10 +22,10 @@ A little corner for my public projects and experiments, refreshed automatically.
 
 <!-- PROJECTS:START -->
 
-- [agentest](https://github.com/naubadnithinkumar/agentest)
-- [ai-yearbook](https://github.com/naubadnithinkumar/ai-yearbook)
-- [save-sift](https://github.com/naubadnithinkumar/save-sift)
-- [harness2](https://github.com/naubadnithinkumar/harness2)
+| Project | What it does | Language | Stars |
+| --- | --- | --- | --- |
+| [ai-yearbook](https://github.com/naubadnithinkumar/ai-yearbook) | An ongoing experiment. | HTML | 0 |
+| [save-sift](https://github.com/naubadnithinkumar/save-sift) | Your saves, across platforms. Organized into knowledge. | JavaScript | 0 |
 
 <!-- PROJECTS:END -->
 
