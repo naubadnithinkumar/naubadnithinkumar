@@ -14,7 +14,7 @@ My journey spans mobile development, frontend engineering and experiments with A
 
 ## Things I tinker with
 
-`JavaScript` · `TypeScript` · `React` · `Kotlin` · `Python` · `AI` · `Open Source`
+`JavaScript` · `TypeScript` · `React` · `Kotlin` · `Python` · `AI` · `Open Source` · `Philosophy` · `Coffee` .
 
 ## My AI coding footprint
 
