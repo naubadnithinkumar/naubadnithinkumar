@@ -16,6 +16,10 @@ My journey spans mobile development, frontend engineering and experiments with A
 
 `JavaScript` · `TypeScript` · `React` · `Kotlin` · `Python` · `AI` · `Open Source`
 
+## My AI coding footprint
+
+[![AI Coding Footprint](./assets/ai-footprint.svg)](https://github.com/naubadnithinkumar/ai-yearbook)
+
 ## What's cooking?
 
 A little corner for my public projects and experiments, refreshed automatically.
