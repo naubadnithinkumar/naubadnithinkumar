@@ -49,6 +49,7 @@ A little corner for my public projects and experiments, refreshed automatically.
 
 | Project | What it does | Language | Stars |
 | --- | --- | --- | --- |
+| [which-ai](https://github.com/naubadnithinkumar/which-ai) | Guess which LLM wrote a text: OpenAI, Anthropic, Google, Meta, Mistral, DeepSeek or xAI. One function on npm and PyPI with three modes (offline fingerprints, LLM judge, ML classifier), plus a single-page web UI. Experimental: estimates, not proof. | Python | 0 |
 | [ai-yearbook](https://github.com/naubadnithinkumar/ai-yearbook) | An ongoing experiment. | HTML | 0 |
 | [save-sift](https://github.com/naubadnithinkumar/save-sift) | Your saves, across platforms. Organized into knowledge. | JavaScript | 0 |
 
